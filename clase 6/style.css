@@ -1,0 +1,94 @@
+/*fuentes y texto:
+color
+font-size
+text-align
+font-family
+font-weight
+letter-spacing
+word-spacing
+
+text-decoration: subrayados, sobrerayados, tachados
+text-shadow: sombra de texto
+text-style: hacer que el texto este en italic
+
+box modeling: propiedades que manejan las cajas de los elementos 
+background-color
+*/
+
+
+.title{
+    text-decoration: 1px solid yellow underline;
+    
+    /*el orden de los valores es fijo, el primero es el movimiento en el eje X y para que se mueva a la izq le tengo que dar un valor negativo y si quiero que vaya a la derecha le tengo que dar un valor positivo, el segundo en el Y, si quiero que vaya para arriba le tengo que poner un valor negativo y si quiero que baje uno positivo,y el 3ro cuanto blur(difuminado) y el cuarto el color
+             X        Y      blur     color
+    */
+    /*text-shadow: 0px 2px 5px red;*/
+    
+    color :white;
+    text-shadow: 0 0 5px rgb(45, 119, 255)*/
+    
+
+}
+
+/*usar text shadow generator para hacerlo mas facil*/
+
+.caja{
+    /*maneja el ancho de la caja*/
+    width: 200px;
+    /*maneja el alto de la caja*/
+    height: 200px;
+    /*maneja el color de fondo de la caja*/
+    /*cuando seteamos ancho y alto ese ancho y alto es hacia la caja de contenido POR DEFECTO*/
+    box-sizing: content-box;
+    background-color: red;
+    display: block;
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 10px;
+    border: 8px dashed black;
+    margin-left: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 10px black;
+    /*hay una box shadow generator*/
+     }
+
+    body{
+        background-color: rgb(221, 132, 132);
+    } 
+
+    /*en css los elementos pueden ser en linea(in line elements) en bloque(block elements) o el linea en bloque (in line-block elements) por defecto cada elemento debe ser de alguno de estas tres categorias, estos elementos son los de html por ej div*/
+    /*en bloque permite modificad dimensiones por ej alto y ancho*/
+    /*en linea no permite modificar dimensiones
+    ocupa todo un bloque
+    en linea ocupa solo su contenido*/
+    /*ejemplo de bloque el div, ejemplo de linea los link(anclas)(a), span, label*/
+    button{
+        width: 100px;
+        height: 100px;
+        display: block;
+
+    }
+    a{
+        width: 100px;
+        height: 100px;
+        background-color: red;
+    }
+
+    /*en linea permite un alineamiento 
+    in line-block tambien
+    permite la modificacion de dimensiones
+
+    los elementos in line-block son
+    img, button, input, texarea, video, iframes
+
+    elementos en bloque
+    div, h1..h6, tags semanticos,formulario, p, nav, main, head, footer, header, section */
+
+
+    /*selector universal, llama a todos los elementos de la pagina*/
+    *{ box-sizing: border-box;
+        /*normalizacion de css*/
+        padding: 0;
+        margin: 0;
+      }

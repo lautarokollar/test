@@ -1,0 +1,59 @@
+ @import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&display=swap');
+ 
+ /*@import url ordena al navegador a descargar cierto archivo de fuente css y ejecutarlo*/
+ /*seleccina todos los h2 de la pagina y les da color rojo al texto*/
+ .nombre-marca {
+    color: blueviolet;
+    font-size: 48px;
+ }
+
+
+ h2 {
+    /*la propiedad color define el color de un texto y el valor red es el color propiamente dicho*/
+        color: red;
+        /*con font-size definimos el tamaño de la fuente y el valor 12px es el tamaño propiamente dicho*/
+        font-size: 12px;
+        /*color de fondo*/
+        background-color: black;
+ }
+
+ /*los selectores de css nos permiten seleccionar/filtrar grupos de elementos para darles un estilo*/
+ /*los selectores de elementos permiten seleccionar un elemento por su nombre de elemento, entonces h2{} selecciona a TODOS los h2 de la pagina*/
+ /*los selectores de clase permiten seleccionar un grupo de elementos por su nombre de clase*/
+/*especificidad en css: un selector tiene mas valor/peso segun mas especifico sea, por ende un selector de clase siempre va a ganar a un selector de elementos porque la clase es mas especifica que el elemento, por ende si un h2 tiene una clase y hay un selector de h2 y un selector de esa clase, el estilo que se aplicara sera el de la clase*/
+/*la cascada de css (cascade style sheets) en caso de que dos propiedades disputen por la misma especificidad quien va a ganar el ultimo que se haya escrito*/
+
+
+
+
+ .principal{
+    background-color: blue;
+    color: green;
+    word-spacing: 30px;
+    letter-spacing: 10px;
+    text-align: center;
+    font-family: "Playwrite AU SA Guides", cursive;
+    font-weight: 800;}
+ 
+.btn{color : white;
+blackground-color: black;
+border: none}
+ .btn-principal{background-color: blueviolet;}
+ .btn-principal2{background-color: pink;}
+
+
+ /*para tener un buen dominio de css hay que connocer bien las propiedades, para saber hasta que punto se le puede dar estilo a algo
+ texto:
+ -font-size tamaño de la fuente
+ -color color del texto
+ -word-spacing espacio entre palabras
+ -letter-spacing espacio entre letras
+ -text-decoration 
+ -font-family define la familia de fuente (el tipo de fuente)
+ -font-weight define el peso de la fuente (que tan en negrita o liviana se ve), depende de la fuente
+ -text-align alineamiento del texto
+ -text-shadow
+ -line-height interespaciado/altura entre lineas/renglones (interlineado)
+ */
+
+ p{line-height: 80px;}  
