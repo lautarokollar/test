@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!-- formularios de registro -->
+ <h1>registro</h1>
+ <form>
+    <div> 
+        <!-- label se usa para describir que debe ingresarse en un campo -->
+    <label for="fullname">Nombre completo:</label>
+    <input type="text" id="fullname" placeholder="Pepito Detal">   
+    <!-- con imput podemos designar un campo y con type que tipo es, label es la instruccion para ese texto -->
+    </div>
+    <div>
+        <label for="email">Ingresa tu email:</label>
+        <input type="email" id="email">
+        <!-- label e id deben coincidir para estar conectados -->
+    </div>
+    <div>
+        <label for="phonenumber">Ingresa tu numero de telefono:</label>
+        <input type="tel" id="phonenumber">
+    </div>
+    <div>
+        <label for="pais">Selecciona tu pais:</label>
+        <select id="pais">
+            <option value="AR">Argentina</option>
+            <option value="CL">Chile</option>
+            <option value="BR">Brasil</option>
+            <option value="UY">Uruguay</option>
+            <option value="PY">Paraguay</option>
+            <option value="BO">Bolivia</option>
+            <option value="PE">Peru</option>
+            <option value="CO">Colombia</option>
+            <option value="VE">Venezuela</option>
+            <option value="0" selected disabled>No seleccionado</option>
+            <!-- esto sirve para guardar el codigo del pais, este valor sera el que se envie al servidor o a donde sea -->
+        </select>
+
+    </div>
+    <div>
+        <label for="descripcion">Ingrese una descripcion:</label>
+        <textarea id="descripcion" rows="10" cols="5"> </textarea>
+    </div>
+    <button type="submit">Enviar</button>
+
+ </form>
+
+
+
+
+
+</body>
+</html>
